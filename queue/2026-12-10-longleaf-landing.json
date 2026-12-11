@@ -1,0 +1,43 @@
+{
+  "scheduled_for": "2026-12-11T11:30:00-05:00",
+  "post_type": "neighborhood",
+  "community": "Longleaf Landing",
+  "format": "carousel",
+  "hook": "Now selling: Longleaf Landing",
+  "caption": "Now selling: Longleaf Landing 🌲 Brand-new Breeze homes on Jacksonville's Northside, priced from the $290s. No CDD, a $41/mo HOA, and four floor plans to choose from. Select first-release homes come with up to $25,000 in FlexCash for closing costs or a rate buydown (subject to lender approval). Be one of the first on Creek Haven Drive. 📞 (904) 593-3440 · breezehomes.com",
+  "hashtags": [
+    "#JacksonvilleHomes",
+    "#NewConstruction",
+    "#NorthsideJax",
+    "#BreezeHomes",
+    "#LongleafLanding"
+  ],
+  "media": [
+    {
+      "filename": "2026-12-10-longleaf-landing-1.png",
+      "url": "https://raw.githubusercontent.com/brzhomes/social-assets/main/media/2026-12-10-longleaf-landing-1.png",
+      "type": "image/png"
+    },
+    {
+      "filename": "2026-12-10-longleaf-landing-2.png",
+      "url": "https://raw.githubusercontent.com/brzhomes/social-assets/main/media/2026-12-10-longleaf-landing-2.png",
+      "type": "image/png"
+    },
+    {
+      "filename": "2026-12-10-longleaf-landing-3.png",
+      "url": "https://raw.githubusercontent.com/brzhomes/social-assets/main/media/2026-12-10-longleaf-landing-3.png",
+      "type": "image/png"
+    },
+    {
+      "filename": "2026-12-10-longleaf-landing-4.png",
+      "url": "https://raw.githubusercontent.com/brzhomes/social-assets/main/media/2026-12-10-longleaf-landing-4.png",
+      "type": "image/png"
+    },
+    {
+      "filename": "2026-12-10-longleaf-landing-5.png",
+      "url": "https://raw.githubusercontent.com/brzhomes/social-assets/main/media/2026-12-10-longleaf-landing-5.png",
+      "type": "image/png"
+    }
+  ],
+  "status": "ready"
+}
