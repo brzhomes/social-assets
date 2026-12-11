@@ -1,0 +1,15 @@
+{
+  "scheduled_for": "2026-12-11T11:30:00-05:00",
+  "post_type": "test",
+  "community": null,
+  "format": "image",
+  "hook": "Handoff test",
+  "caption": "Test caption. Not for posting.",
+  "hashtags": [],
+  "media": [
+    {"filename": "test-2026-12-10.png",
+     "url": "https://raw.githubusercontent.com/brzhomes/social-assets/main/media/test-2026-12-10.png",
+     "type": "image/png"}
+  ],
+  "status": "ready"
+}
