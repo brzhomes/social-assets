@@ -1,0 +1,23 @@
+{
+  "scheduled_for": "2026-12-14T08:45:00-05:00",
+  "post_type": "tip",
+  "community": null,
+  "format": "reel",
+  "hook": "Your sprinklers are still on summer mode",
+  "caption": "Jax, quick one 💧 Winter watering rules are in effect: once a week until mid-March. Odd addresses water Saturday, even addresses Sunday, and never between 10 a.m. and 4 p.m. Takes two minutes to reset your timer, and your water bill will thank you. Save this for your next HOA group chat. 😉",
+  "hashtags": [
+    "#Jacksonville",
+    "#DuvalCounty",
+    "#JaxHomeowners",
+    "#FloridaLiving",
+    "#BreezeHomes"
+  ],
+  "media": [
+    {
+      "filename": "2026-12-14-jax-winter-watering-reel.mp4",
+      "url": "https://raw.githubusercontent.com/brzhomes/social-assets/main/media/2026-12-14-jax-winter-watering-reel.mp4",
+      "type": "video/mp4"
+    }
+  ],
+  "status": "ready"
+}
